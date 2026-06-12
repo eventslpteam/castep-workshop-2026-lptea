@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic CASTEP: A Practical Workshop</title>
+
+    <style>
+        :root {
+            --main-blue: #00468c;
+            --light-gray: #f9f9f9;
+            --success-green: #d4edda;
+            --dark-green: #155724;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            background-color: #fff;
+        }
+
+        /* ===== LAYOUT ===== */
+        .layout {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar {
+            width: 240px;
+            background: var(--main-blue);
+            color: white;
+            padding: 20px;
+            position: fixed;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .sidebar h3, .sidebar h4 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 8px 0;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .sidebar a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .sidebar hr {
+            border: 0;
+            border-top: 1px solid rgba(255,255,255,0.3);
+            margin: 15px 0;
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        .content {
+            margin-left: 260px;
+            padding: 20px;
+            max-width: 900px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--main-blue);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header-logos {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .header-logos img {
+            max-height: 100px;
+        }
+
+        h1 { color: var(--main-blue); margin-bottom: 5px; }
+
+        .subtitle {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        .organizer {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .box {
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .overview-box {
+            background-color: var(--light-gray);
+            border-left: 5px solid var(--main-blue);
+        }
+
+        .register-box {
+            background-color: var(--success-green);
+            border: 1px solid #c3e6cb;
+            text-align: center;
+        }
+
+        .register-box a {
+            color: var(--dark-green);
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        section { margin-bottom: 30px; }
+
+        h2 {
+            color: var(--main-blue);
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .day {
+            background: #eee;
+            padding: 10px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            vertical-align: top;
+        }
+
+        .time {
+            white-space: nowrap;
+            font-weight: bold;
+            color: var(--main-blue);
+            width: 120px;
+        }
+
+        footer p {
+            text-align: center;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 800px) {
+            .layout {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+            }
+
+            .content {
+                margin-left: 0;
+            }
+
+            .header-logos {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- ===== SIDEBAR MENU ===== -->
+    <nav class="sidebar">
+        <h3>Workshop Menu</h3>
+        <a href="castep-workshop.pdf" target="_blank">Program</a>
+        <a href="https://forms.gle/a9V25MzFmmtqZxBf8">Registration</a>
+
+        <hr>
+
+        <h4>Materials</h4>
+        <!-- <a href="#">Slides Day 1</a>
+        <a href="#">Slides Day 2</a>
+        <a href="#">Tutorials</a>
+        <a href="#">Data Files</a>
+        <a href="flyer.pdf" target="_blank">Download Flyer (PDF)</a> -->
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="content">
+
+        <header>
+            <div class="header-logos">
+                <img src="univ-medea.png" alt="University of Medea">
+                <img src="logo-lptea.png" alt="LPTEA Logo">
+            </div>
+
+            <h1>Academic CASTEP in Practice</h1>
+            <p class="subtitle">A Linux-Based Workshop on Installation, Computation, and Post-Processing</p>
+
+            <p>
+                <strong>21 June 2026</strong><br>
+                <a href="https://maps.app.goo.gl/E7zagKzWJ2n4NpA8A">
+                    Laboratory of Physics of Experimental Techniques and its Applications (PTEA)
+                </a>
+            </p>
+
+            <div class="organizer">
+                Organized by the Laboratory of Physics of Experimental Techniques and its Applications (PTEA)<br>
+                Instructor: Dr. Aissam Hidoussi (University Center of Barika)
+            </div>
+        </header>
+
+        <section class="box overview-box">
+            <h3>Workshop Overview</h3>
+            <p>
+                Academic CASTEP - the Cambridge Serial Total Energy Package - is a plane-wave pseudopotential code for first-principles electronic structure calculations, distributed free of charge to academic institutions worldwide under the STFC license. Although it is well established in the international research community, many students and researchers find that the practical side of the code presents a genuine obstacle: getting it compiled, configured, and running correctly on a Linux system is a nontrivial step that textbooks rarely address.
+            </p>
+
+            <p>
+                    This one-day workshop is designed to close that gap. The goal is straightforward - participants leave with the ability to install, run, and post-process Academic CASTEP calculations on their own machines, independently and without relying on pre-configured environments.
+            </p>
+        </section>
+
+        <section>
+            <h2>Objectives</h2>
+            <ul>
+                <li>Install and configure Academic CASTEP on their own computers.</li>
+                <li>Compile and set up the software in a Linux environment.</li>
+                <li>Run Academic CASTEP calculations independently.</li>
+                <li>Prepare and manage input files for simulations.</li>
+                <li>Perform post-processing and analysis of calculation results.</li>
+                <li>Work without relying on pre-configured systems or external assistance.</li>
+                <li>Develop a complete workflow for conducting first-principles calculations using Academic CASTEP.</li>
+            </ul>
+        </section>
+
+        <section class="box register-box">
+            <div>Participation is <strong>FREE</strong>.</div>
+
+            <a href="https://forms.gle/a9V25MzFmmtqZxBf8">
+                👉 CLICK HERE TO REGISTER NOW
+            </a>
+
+            <br><br>
+            <strong>Deadline 19 June 2026</strong>
+        </section>
+
+    <section class="program">
+        <h2>Workshop Program</h2>
+        <h3>Academic CASTEP in Practice: A Linux-Based Workshop on Installation, Computation, and Post-Processing</h3>
+
+        <table class="program-table">
+            <thead>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>08:30 – 09:00</td>
+                <td>Registration and Workshop Setup</td>
+            </tr>
+
+            <tr>
+                <td>09:00 – 09:15</td>
+                <td>
+                <strong>Welcome and Introduction to Academic CASTEP</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>09:15 – 09:45</td>
+                <td>
+                <strong>Linux Environment and Workshop Preparation</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>09:45 – 10:45</td>
+                <td>
+                <strong>Hands-On Session I: Compiling Academic CASTEP from Source</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>10:45 – 11:00</td>
+                <td>Coffee Break</td>
+            </tr>
+
+            <tr>
+                <td>11:00 – 12:30</td>
+                <td>
+                <strong>Hands-On Session II: Running a First-Principles Calculation from Scratch</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>12:30 – 13:30</td>
+                <td>Lunch Break</td>
+            </tr>
+
+            <tr>
+                <td>13:30 – 14:30</td>
+                <td>
+                <strong>Convergence Testing and Calculation Validation</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>14:30 – 15:15</td>
+                <td>
+                <strong>Pseudopotentials in CASTEP</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>15:15 – 15:30</td>
+                <td>Coffee Break</td>
+            </tr>
+
+            <tr>
+                <td>15:30 – 16:30</td>
+                <td>
+                <strong>Post-Processing with CASTEP Utilities</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>16:30 – 17:15</td>
+                <td>
+                <strong>Practical DFT+U in CASTEP</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>17:15 – 17:45</td>
+                <td>
+                <strong>From Desktop to HPC Clusters</strong>
+                </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td>17:45 – 18:00</td>
+                <td>Discussion, Questions, and Closing Remarks</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+        <footer>
+            <a href="https://maps.app.goo.gl/C2zdpbNTUFATCwRV8">
+                <p>Venue: Conference Room, Research Laboratories Building, University of Medea</p>
+            </a>
+        </footer>
+
+    </div>
+</div>
+
+</body>
+</html>
